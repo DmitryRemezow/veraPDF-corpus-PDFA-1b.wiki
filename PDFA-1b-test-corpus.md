@@ -31,7 +31,7 @@
 
 [6-1-12-t03-fail-a](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.12%20Implementation%20Limits/veraPDF%20test%20suite%206-1-12-t03-fail-a.pdf): Maximum length of a string is more than 65535. The last bookmark contains 65827 bytes
 
-[6-1-12- t03-fail-b] (https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.12%20Implementation%20Limits/veraPDF%20test%20suite%206-1-12-t03-fail-b.pdf): Info and XMP dictionary's contains 65550 bytes in "Keywords" entry.
+[6-1-12- t03-fail-b] (https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.12%20Implementation%20Limits/veraPDF%20test%20suite%206-1-12-t03-fail-b.pdf): Info dictionary and the embedded XMP package contain 65550 bytes in "Keywords" entry.
 
 [6-1-12- t03-fail-c] (https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.12%20Implementation%20Limits/veraPDF%20test%20suite%206-1-12-t03-fail-c.pdf): Content stream contains string with 65538 bytes.
 
