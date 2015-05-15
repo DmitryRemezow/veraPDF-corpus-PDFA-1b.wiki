@@ -45,5 +45,5 @@
 
 [6-1-12- t09-fail-a](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.12%20Implementation%20Limits/veraPDF%20test%20suite%206-1-12-t09-fail-a.pdf): Maximum number of colorants for DeviceN exceeded. DeviceN colorspace contains 9 colorants.
 
-[6-1-12- t10-fail-a](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.12%20Implementation%20Limits/veraPDF%20test%20suite%206-1-12-t10-fail-a.pdf): Character identifier greater than 65535 in CMAP dictionary.
+[6-1-12- t10-fail-a](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.12%20Implementation%20Limits/veraPDF%20test%20suite%206-1-12-t10-fail-a.pdf): Character identifier greater than 65535 in the embedded CMap.
 
